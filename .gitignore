@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+frontend/dist/
+backend/target/
+*.class
+
+# Env files
+.env
+.env.local
+*.env
+!*.env.example
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+mvnw
+mvnw.cmd
+
+# Test
+coverage/
+formance/
+
+# Misc
+*.tmp
+.copilot/
